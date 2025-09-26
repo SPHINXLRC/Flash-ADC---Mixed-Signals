@@ -1,0 +1,306 @@
+LTspice 24.1.6 for Windows
+Circuit: C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\EX3.net
+Start Time: Thu Sep 18 13:05:05 2025
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\EX3.net(42): Limiting rise time to 5e-06.
+
+V2 Vin 0 PULSE(0 1.2 0 0 0 50u 100u)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\EX3.net(42): Limiting fall time to 5e-06.
+
+V2 Vin 0 PULSE(0 1.2 0 0 0 50u 100u)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\EX3.net(43): Limiting rise time to 2.5e-06.
+
+V3 CLK 0 PULSE(0 1.2 0 0 0 25u 50u)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\EX3.net(43): Limiting fall time to 2.5e-06.
+
+V3 CLK 0 PULSE(0 1.2 0 0 0 25u 50u)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\EX3.net(44): Limiting rise time to 2.5e-06.
+
+V4 0 CLKn PULSE(0 1.2 0 0 0 25u 50u)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\EX3.net(44): Limiting fall time to 2.5e-06.
+
+V4 0 CLKn PULSE(0 1.2 0 0 0 25u 50u)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Direct Newton iteration for .op point succeeded.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.0732883473792750e-06 to 1.0732883473802749e-06 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.9208778414371648e-05 to 7.9208778414372651e-05 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.9208778414372651e-05 to 7.9208778414373654e-05 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.0126291960917271e-04 to 1.0126291960917372e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.7920601095860030e-04 to 1.7920601095860130e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.0107328834715918e-04 to 2.0107328834716019e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.0107328834716019e-04 to 2.0107328834716119e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.0107328834716119e-04 to 2.0107328834716219e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.0107328834716620e-04 to 2.0107328834716721e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.0107328834716721e-04 to 2.0107328834716821e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.0107328834716921e-04 to 2.0107328834717021e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.7920601095733399e-04 to 2.7920601095733497e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833933088e-04 to 3.0107328833933186e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833933186e-04 to 3.0107328833933283e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833933283e-04 to 3.0107328833933381e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833933381e-04 to 3.0107328833933479e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833933479e-04 to 3.0107328833933576e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833933576e-04 to 3.0107328833933674e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833933674e-04 to 3.0107328833933771e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833933771e-04 to 3.0107328833933869e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833933869e-04 to 3.0107328833933966e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833933966e-04 to 3.0107328833934064e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833934064e-04 to 3.0107328833934162e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833934162e-04 to 3.0107328833934259e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833934259e-04 to 3.0107328833934357e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833934357e-04 to 3.0107328833934454e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833934454e-04 to 3.0107328833934552e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833934552e-04 to 3.0107328833934649e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833934649e-04 to 3.0107328833934747e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833934747e-04 to 3.0107328833934845e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833934845e-04 to 3.0107328833934942e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833934942e-04 to 3.0107328833935040e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833935040e-04 to 3.0107328833935137e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833935137e-04 to 3.0107328833935235e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833935235e-04 to 3.0107328833935333e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833935333e-04 to 3.0107328833935430e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833935430e-04 to 3.0107328833935528e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833935528e-04 to 3.0107328833935625e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833935625e-04 to 3.0107328833935723e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833935723e-04 to 3.0107328833935820e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833935820e-04 to 3.0107328833935918e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833935918e-04 to 3.0107328833936016e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936016e-04 to 3.0107328833936113e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936113e-04 to 3.0107328833936211e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936211e-04 to 3.0107328833936308e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936308e-04 to 3.0107328833936406e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936406e-04 to 3.0107328833936503e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936503e-04 to 3.0107328833936601e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936601e-04 to 3.0107328833936699e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936699e-04 to 3.0107328833936796e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936796e-04 to 3.0107328833936894e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936894e-04 to 3.0107328833936991e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833936991e-04 to 3.0107328833937089e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833937089e-04 to 3.0107328833937186e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833937186e-04 to 3.0107328833937284e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833937284e-04 to 3.0107328833937382e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833937382e-04 to 3.0107328833937479e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833937479e-04 to 3.0107328833937577e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833937577e-04 to 3.0107328833937674e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833937674e-04 to 3.0107328833937772e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833937772e-04 to 3.0107328833937870e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833937870e-04 to 3.0107328833937967e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833937967e-04 to 3.0107328833938065e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833938065e-04 to 3.0107328833938162e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833938162e-04 to 3.0107328833938260e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833938260e-04 to 3.0107328833938357e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833938357e-04 to 3.0107328833938455e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833938455e-04 to 3.0107328833938553e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833938553e-04 to 3.0107328833938650e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833938650e-04 to 3.0107328833938748e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833938748e-04 to 3.0107328833938845e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833938845e-04 to 3.0107328833938943e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833938943e-04 to 3.0107328833939040e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833939040e-04 to 3.0107328833939138e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833939138e-04 to 3.0107328833939236e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833939236e-04 to 3.0107328833939333e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833939333e-04 to 3.0107328833939431e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833939431e-04 to 3.0107328833939528e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833939528e-04 to 3.0107328833939626e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833939626e-04 to 3.0107328833939724e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833939724e-04 to 3.0107328833939821e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833939821e-04 to 3.0107328833939919e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833939919e-04 to 3.0107328833940016e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940016e-04 to 3.0107328833940114e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940114e-04 to 3.0107328833940211e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940211e-04 to 3.0107328833940309e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940309e-04 to 3.0107328833940407e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940407e-04 to 3.0107328833940504e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940504e-04 to 3.0107328833940602e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940602e-04 to 3.0107328833940699e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940699e-04 to 3.0107328833940797e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940797e-04 to 3.0107328833940894e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940894e-04 to 3.0107328833940992e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833940992e-04 to 3.0107328833941090e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833941090e-04 to 3.0107328833941187e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833941187e-04 to 3.0107328833941285e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833941285e-04 to 3.0107328833941382e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833941382e-04 to 3.0107328833941480e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833941480e-04 to 3.0107328833941578e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833941578e-04 to 3.0107328833941675e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833941675e-04 to 3.0107328833941773e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833941773e-04 to 3.0107328833941870e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833941870e-04 to 3.0107328833941968e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833941968e-04 to 3.0107328833942065e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833942065e-04 to 3.0107328833942163e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833942163e-04 to 3.0107328833942261e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833942261e-04 to 3.0107328833942358e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833942358e-04 to 3.0107328833942456e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833942456e-04 to 3.0107328833942553e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833942553e-04 to 3.0107328833942651e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833942651e-04 to 3.0107328833942748e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833942748e-04 to 3.0107328833942846e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833942846e-04 to 3.0107328833942944e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833942944e-04 to 3.0107328833943041e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833943041e-04 to 3.0107328833943139e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833943139e-04 to 3.0107328833943236e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833943236e-04 to 3.0107328833943334e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833943334e-04 to 3.0107328833943431e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833943431e-04 to 3.0107328833943529e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833943529e-04 to 3.0107328833943627e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833943627e-04 to 3.0107328833943724e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833943724e-04 to 3.0107328833943822e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833943822e-04 to 3.0107328833943919e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833943919e-04 to 3.0107328833944017e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944017e-04 to 3.0107328833944115e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944115e-04 to 3.0107328833944212e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944212e-04 to 3.0107328833944310e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944310e-04 to 3.0107328833944407e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944407e-04 to 3.0107328833944505e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944505e-04 to 3.0107328833944602e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944602e-04 to 3.0107328833944700e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944700e-04 to 3.0107328833944798e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944798e-04 to 3.0107328833944895e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944895e-04 to 3.0107328833944993e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833944993e-04 to 3.0107328833945090e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833945090e-04 to 3.0107328833945188e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833945188e-04 to 3.0107328833945285e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833945285e-04 to 3.0107328833945383e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.0107328833948869e-04 to 3.0107328833948966e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.7920601096033018e-04 to 3.7920601096033115e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.7920877841505021e-04 to 3.7920877841505119e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 3.7920877841505119e-04 to 3.7920877841505216e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 4.0126291961260627e-04 to 4.0126291961260725e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 4.7920601096206815e-04 to 4.7920601096206912e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 5.0107328833809547e-04 to 5.0107328833809645e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 5.7920601096226893e-04 to 5.7920601096226991e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 5.7920877841647700e-04 to 5.7920877841647798e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 5.7920877841647798e-04 to 5.7920877841647895e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 6.0126291964390354e-04 to 6.0126291964390452e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 6.7920601096453236e-04 to 6.7920601096453333e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.0107328831536472e-04 to 7.0107328831536570e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.7920601096475391e-04 to 7.7920601096475488e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 8.0107328834833806e-04 to 8.0107328834833904e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 8.0107328834834002e-04 to 8.0107328834834099e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 8.7920601096182975e-04 to 8.7920601096183072e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 8.7920877840170174e-04 to 8.7920877840170272e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 8.7920877840170272e-04 to 8.7920877840170369e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 9.7920601096293113e-04 to 9.7920601096293221e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 9.7920877841714050e-04 to 9.7920877841714158e-04 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.0012629196124757e-03 to 1.0012629196124857e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.0792060109625448e-03 to 1.0792060109625547e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.1012629196347685e-03 to 1.1012629196347785e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.1792060109631073e-03 to 1.1792060109631173e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.2012629196079408e-03 to 1.2012629196079508e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.2792060109614214e-03 to 1.2792060109614314e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.2792087784140663e-03 to 1.2792087784140762e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.3010732883414519e-03 to 1.3010732883414618e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.3012629196096574e-03 to 1.3012629196096674e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.3792060109592236e-03 to 1.3792060109592335e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.4012629196263197e-03 to 1.4012629196263296e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.4792060109620928e-03 to 1.4792060109621028e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.4792087784120183e-03 to 1.4792087784120283e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.5010732883450062e-03 to 1.5010732883450162e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.5012629195922669e-03 to 1.5012629195922768e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.5792060109626892e-03 to 1.5792060109626992e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.5792087784125249e-03 to 1.5792087784125349e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.5792087784125349e-03 to 1.5792087784125448e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.6010732883418135e-03 to 1.6010732883418235e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.6012629196322876e-03 to 1.6012629196322976e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.6792060109598187e-03 to 1.6792060109598287e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.7012629195963605e-03 to 1.7012629195963704e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.7792060109620364e-03 to 1.7792060109620463e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.8012629196373661e-03 to 1.8012629196373761e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.8792060109610882e-03 to 1.8792060109610982e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.9012629195780894e-03 to 1.9012629195780993e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.9792060109599962e-03 to 1.9792060109600062e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 1.9792087784124019e-03 to 1.9792087784124119e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.0010732883263406e-03 to 2.0010732883263506e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.0012629196148211e-03 to 2.0012629196148311e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.0792060109610564e-03 to 2.0792060109610664e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.0792087784157823e-03 to 2.0792087784157923e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.1010732883344242e-03 to 2.1010732883344342e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.1012629196393573e-03 to 2.1012629196393673e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.1792060109631192e-03 to 2.1792060109631292e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.2012629196172910e-03 to 2.2012629196173010e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.2792060109589189e-03 to 2.2792060109589288e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.2792087784102829e-03 to 2.2792087784102928e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.3010732883000490e-03 to 2.3010732883000590e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.3012629195945482e-03 to 2.3012629195945582e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.3792060109578276e-03 to 2.3792060109578375e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.3792087784153333e-03 to 2.3792087784153433e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.4010732883477828e-03 to 2.4010732883477928e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.4012629195712377e-03 to 2.4012629195712476e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.4792060109636383e-03 to 2.4792060109636482e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.5012629196377984e-03 to 2.5012629196378084e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.5792060109591985e-03 to 2.5792060109592085e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.6010732883222829e-03 to 2.6010732883222929e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.6012629196157377e-03 to 2.6012629196157477e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.6792060109622888e-03 to 2.6792060109622987e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.6792087784135547e-03 to 2.6792087784135647e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.6792087784135647e-03 to 2.6792087784135747e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.7012629196305495e-03 to 2.7012629196305595e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.7792087784081787e-03 to 2.7792087784081886e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883223394e-03 to 2.8010732883223493e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883223493e-03 to 2.8010732883223593e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883223593e-03 to 2.8010732883223693e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883223693e-03 to 2.8010732883223793e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883223793e-03 to 2.8010732883223892e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883223892e-03 to 2.8010732883223992e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883223992e-03 to 2.8010732883224092e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883224092e-03 to 2.8010732883224192e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883224192e-03 to 2.8010732883224291e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883224291e-03 to 2.8010732883224391e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883224391e-03 to 2.8010732883224491e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883224491e-03 to 2.8010732883224591e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883224591e-03 to 2.8010732883224690e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883224690e-03 to 2.8010732883224790e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883224790e-03 to 2.8010732883224890e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883224890e-03 to 2.8010732883224990e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883224990e-03 to 2.8010732883225089e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883225089e-03 to 2.8010732883225189e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883225189e-03 to 2.8010732883225289e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883225289e-03 to 2.8010732883225389e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883225389e-03 to 2.8010732883225488e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883225488e-03 to 2.8010732883225588e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883225588e-03 to 2.8010732883225688e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883225688e-03 to 2.8010732883225788e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883225788e-03 to 2.8010732883225887e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883225887e-03 to 2.8010732883225987e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883225987e-03 to 2.8010732883226087e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883226087e-03 to 2.8010732883226187e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883226187e-03 to 2.8010732883226286e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883226286e-03 to 2.8010732883226386e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883226386e-03 to 2.8010732883226486e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883226486e-03 to 2.8010732883226586e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883226586e-03 to 2.8010732883226685e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883226685e-03 to 2.8010732883226785e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883226785e-03 to 2.8010732883226885e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883226885e-03 to 2.8010732883226985e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883226985e-03 to 2.8010732883227084e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883227084e-03 to 2.8010732883227184e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883227184e-03 to 2.8010732883227284e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883227284e-03 to 2.8010732883227384e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883227384e-03 to 2.8010732883227483e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883227483e-03 to 2.8010732883227583e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883227583e-03 to 2.8010732883227683e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883227683e-03 to 2.8010732883227783e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883227783e-03 to 2.8010732883227882e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883227882e-03 to 2.8010732883227982e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883227982e-03 to 2.8010732883228082e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8010732883230775e-03 to 2.8010732883230875e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8012629196243655e-03 to 2.8012629196243755e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.8792060109622806e-03 to 2.8792060109622906e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.9012629196265832e-03 to 2.9012629196265931e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.9792060109629214e-03 to 2.9792060109629314e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.9792087784036277e-03 to 2.9792087784036377e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 2.9792087784036377e-03 to 2.9792087784036476e-03 seconds.
+Total elapsed time: 2.886 seconds.
+
+Files loaded:
+C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\EX3.net
+C:\users\lucas-ryan\AppData\Local\LTspice\lib\cmp\standard.mos
+

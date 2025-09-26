@@ -1,0 +1,20 @@
+LTspice 24.1.6 for Windows
+Circuit: C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\EX4.net
+Start Time: Fri Sep 19 00:03:09 2025
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.255 seconds.
+
+Files loaded:
+C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\EX4.net
+C:\users\lucas-ryan\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\users\lucas-ryan\Documents\Sinais Mistos\Lista 1\TSMC180nm.lib.txt
+
