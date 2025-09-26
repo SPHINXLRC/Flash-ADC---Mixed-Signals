@@ -1,6 +1,6 @@
 LTspice 24.1.6 for Windows
-Circuit: C:\users\lucas-ryan\Documents\Sinais Mistos\Projeto final\ADC_Flash.net
-Start Time: Thu Sep 25 22:15:12 2025
+Circuit: C:\users\lucas-ryan\Documents\Sinais Mistos\Projeto final\2 bits\ADC_Flash_2bits.net
+Start Time: Fri Sep 26 13:59:35 2025
 solver = Normal
 Maximum thread count: 8
 tnom = 27
@@ -26,10 +26,10 @@ Gmin = 2.70769e-13
 Gmin = 0
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 0.154 seconds.
+Total elapsed time: 0.145 seconds.
 
 Files loaded:
-C:\users\lucas-ryan\Documents\Sinais Mistos\Projeto final\ADC_Flash.net
+C:\users\lucas-ryan\Documents\Sinais Mistos\Projeto final\2 bits\ADC_Flash_2bits.net
 C:\users\lucas-ryan\AppData\Local\LTspice\lib\cmp\standard.mos
 C:\users\lucas-ryan\AppData\Local\LTspice\lib\sub\LT1711.sub
 
